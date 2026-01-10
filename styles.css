@@ -1,0 +1,68 @@
+html {
+  height: 100%;
+}
+
+body {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  margin: 0px;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+
+#nav-selections {
+  display: flex;
+  gap: 20px;
+}
+
+.brand {
+  font-size: x-large;
+  color: rgb(212, 0, 0);
+}
+
+main {
+  display: flex;
+  gap: 20px;
+  align-items: start;
+}
+
+article > h1 {
+  margin: 0px;
+}
+
+footer {
+  text-align: center;
+  color: white;
+  padding: 20px;
+  background-color: black;
+  /* justify-content: center; */
+}
+
+#section-1 {
+  padding: 10px;
+  /* border: 1px solid red; */
+}
+
+ul {
+  padding-left: 0px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0px;
+}
+
+ul > li {
+  /* removes the bullet point from Unordered List */
+  list-style-type: none;
+  background-color: rgb(212, 0, 0);
+  border-radius: 10px;
+  padding: 10px;
+  padding-right: 40px;
+}
